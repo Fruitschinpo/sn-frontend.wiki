@@ -1,2 +1,5 @@
 * [Home](Home)
+* [Learning](Learning)
+* [Libraries](Libraries)
 * [Configuration](Configuration)
+* [FAQ](FAQ)
