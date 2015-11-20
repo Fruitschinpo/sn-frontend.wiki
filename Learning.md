@@ -1,1 +1,10 @@
-asdf
+## JavaScript
+Since we use JS. You need to have an understanding of it works. We use an object-oriented approach and create our custom widgets as objects and then use them to create html.
+
+Javascript for logic, css for style, html for view structure. Things to read to get an understanding of how this shit works:
+* [Introduction to Objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript)
+* [Working with Objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects)
+* [General Syntax help & Explanation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+* [Javascript bind](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind)
+* [CSS resource](https://developer.mozilla.org/en-US/docs/Web/CSS)
+* [HTML resource](https://developer.mozilla.org/en-US/docs/Web/HTML)
