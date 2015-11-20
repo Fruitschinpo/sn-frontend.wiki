@@ -31,8 +31,6 @@ DocumentRoot "/var/www"
     Require all granted
 </Directory>
 
-ProxyPass "/movie" "http://localhost:3000/movie"
-ProxyPassReverse "/movie" "http://localhost:3000/movie"
 ProxyPass "/search/movie" "http://localhost:3000/search/movie"
 ProxyPassReverse "/search/movie" "http://localhost:3000/search/movie"
 ```
