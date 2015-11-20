@@ -1,1 +1,2 @@
-1. [Home](Home)
+* [Home](Home)
+* [Configuration](Configuration)
