@@ -11,5 +11,6 @@ Things to read to get an understanding of how this shit works:
 
 ## CSS
 * [CSS resource](https://developer.mozilla.org/en-US/docs/Web/CSS)
+
 ## HTML
 * [HTML resource](https://developer.mozilla.org/en-US/docs/Web/HTML)
