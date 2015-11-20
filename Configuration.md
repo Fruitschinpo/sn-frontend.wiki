@@ -55,7 +55,7 @@ chmod -R o+x ~/
 ### Windows with XAMPP
 
 How to find the config file in XAMPP
-![ScreenShot](https://github.com/Fruitschinpo/sn-frontend/blob/master/readme-img/bild.png))
+![ScreenShot](https://github.com/Fruitschinpo/sn-frontend/blob/master/readme-img/bild.png)
 
 Just paste these lines into the config file httpd.conf, set Directory to C:\xampp\htdocs\ and uncomment:
 ```
