@@ -25,6 +25,10 @@ Woah! Easy! It's actually quite simple. The file [request.js](https://github.com
 ### I meant how it actually does it...
 It uses [XMLHttpRequest](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest) See the [request.js](https://github.com/Fruitschinpo/sn-frontend/blob/master/js/app/request.js) file for how to use it.
 
+## I made an request to the server and it didn't work.
+Make sure the server has a route for the url you're sending the request to. 
+And make sure that the apache has the ProxyPass for the url you're trying to access.
+
 ## My code won't run...
 [Don't Panic!](https://www.youtube.com/watch?v=d-diB65scQU)
 
