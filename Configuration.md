@@ -40,6 +40,12 @@ DocumentRoot "/PATH/TO/FRONTEND"
 
 ProxyPass "/search/" "http://localhost:3000/search/"
 ProxyPassReverse "/search/" "http://localhost:3000/search/"
+
+ProxyPass "/user/" "http://localhost:3000/user/"
+ProxyPassReverse "/user/" "http://localhost:3000/user/"
+
+ProxyPass "/movie/" "http://localhost:3000/movie/"
+ProxyPassReverse "/movie/" "http://localhost:3000/movie/"
 ```
 Make sure the mod_proxy, mod_rewrite are uncommented. Otherwise it will not work
 ```
