@@ -31,8 +31,8 @@ DocumentRoot "/var/www"
     Require all granted
 </Directory>
 
-ProxyPass "/search/movie" "http://localhost:3000/search/movie"
-ProxyPassReverse "/search/movie" "http://localhost:3000/search/movie"
+ProxyPass "/search/" "http://localhost:3000/search/"
+ProxyPassReverse "/search/" "http://localhost:3000/search/"
 ```
 
 The "/var/www" is the sn-frontend folder where all the html,js is located. e.g "/home/phcr/Project/sn-frontend" I have symlinked my /var/www. 
