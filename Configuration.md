@@ -24,6 +24,13 @@ DocumentRoot "/PATH/TO/FRONTEND"
 </Directory>
 
 <Directory "/PATH/TO/FRONTEND"> 
+
+    # We can write localhost/register and it will refer to the localhost/register.html file
+    RewriteEngine On
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^([^\.]+)$ $1.html [NC,L]
+
+    # Follow SymLinks, If you symlink your /PATH/TO/FRONTEND
     Options Indexes FollowSymLinks
 
     AllowOverride none
