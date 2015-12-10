@@ -9,12 +9,7 @@ apt-get install apache
 ```
 Will do the trick.
 
-Some configurations that must be present in the config file of apache. On linux it can be found in.
-```
-/etc/httpd/conf/httpd.conf
-/etc/apache2/conf/apache2.conf
-```
-On XAMPP click config for apache and then select httpd.confg
+Some configurations that must be present in the config file of apache. Locate where apache is installed on your computer and find the config file.
 
 ```
 DocumentRoot "/PATH/TO/FRONTEND"
