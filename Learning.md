@@ -12,5 +12,8 @@ Things to read to get an understanding of how this shit works:
 ## CSS
 * [CSS resource](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
+## Logic Pattern
+The pattern we use for our logic can be read about here:
+* [Passive View](http://martinfowler.com/eaaDev/PassiveScreen.html)
 ## HTML
 * [HTML resource](https://developer.mozilla.org/en-US/docs/Web/HTML)
