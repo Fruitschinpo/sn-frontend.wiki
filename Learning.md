@@ -15,5 +15,5 @@ Things to read to get an understanding of how this shit works:
 ## HTML
 * [HTML resource](https://developer.mozilla.org/en-US/docs/Web/HTML)
 
-## Logic Pattern
+## Pattern
 * [Passive View](http://martinfowler.com/eaaDev/PassiveScreen.html)
