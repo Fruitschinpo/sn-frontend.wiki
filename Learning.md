@@ -1,4 +1,4 @@
-JavaScript for logic, CSS for style, HTML for view structure.
+JavaScript for logic, CSS for style, HTML for view structure. Pattern for structure.
 
 ## JavaScript
 Since we use JS. You need to have an understanding of it works. We use an object-oriented approach and create our custom widgets as objects and then use them to create html.
