@@ -1,7 +1,6 @@
 ## Apache
 We use apache httpd server to host this site.
 
-### Linux/Mac
 You will need to have [Apache httpd server](https://httpd.apache.org/) installed. 
 If you're running linux, your package manager will probably have apache as an available package in that case:
 ```
@@ -56,15 +55,13 @@ LoadModule proxy_express_module libexec/apache2/mod_proxy_express.so
 LoadModule rewrite_module libexec/apache2/mod_rewrite.so
 ```
 
-
-
-The "/var/www" is the sn-frontend folder where all the html,js is located. e.g "/home/phcr/Project/sn-frontend" I have symlinked my /var/www. 
+The "/PATH/TO/FRONTEND" is the sn-frontend folder where all the html,js,css is located. e.g "/home/phcr/Project/sn-frontend" I have symlinked my /PATH/TO/FRONTEND like this. 
 ```
-ln -s source destination, on linux. 
+ln -s source destination //on linux. 
 e.g ln -s /home/phcr/Project/sn-frontend /var/www
 ```
 
- If you're running on linux. Make sure that apache can access your project 
+ If you're running on linux. Make sure that apache can access your project using chmod
 ```
 chmod o+x folder
 ```
@@ -72,18 +69,4 @@ to make it readable and executable by anyone, see chmod docs for more informatio
 ```
 chmod -R o+x ~/
 ```
-
-### Windows with XAMPP
-
-How to find the config file in XAMPP
-![ScreenShot](https://github.com/Fruitschinpo/sn-frontend/blob/master/readme-img/bild.png)
-
-Just paste these lines into the config file httpd.conf, set Directory to C:\xampp\htdocs\ and uncomment:
-```
-LoadModule proxy_connect_module modules/mod_proxy_connect.so
-LoadModule proxy_express_module modules/mod_proxy_express.so
-LoadModule proxy_html_module modules/mod_proxy_html.so
-LoadModule proxy_http_module modules/mod_proxy_http.so
-LoadModule proxy_scgi_module modules/mod_proxy_scgi.so
-```
-
+~ is a shortcut for your home folder.
