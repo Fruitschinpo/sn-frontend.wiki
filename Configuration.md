@@ -17,13 +17,13 @@ Some configurations that must be present in the config file of apache. On linux 
 On XAMPP click config for apache and then select httpd.confg
 
 ```
-DocumentRoot "/var/www"
+DocumentRoot "/PATH/TO/FRONTEND"
 <Directory />
     AllowOverride none
     Require all granted
 </Directory>
 
-<Directory "/var/www"> 
+<Directory "/PATH/TO/FRONTEND"> 
     Options Indexes FollowSymLinks
 
     AllowOverride none
